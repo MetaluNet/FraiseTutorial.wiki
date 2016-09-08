@@ -12,7 +12,7 @@ Le micro-processeur contient un programme qui peut être modifié (voir section 
 ###La carte Fruit 8X2A
 
 
-![carte 8x2a](carte8X2A.png)
+![carte 8x2a](./carte8X2A.png)
 
 Elle contient principalement un micro-processeur PIC18F26K22 et des composants électroniques (des résistances, condensateurs, etc.). La carte possède neuf connecteurs blancs à trois points qui servent au branchement des leds, servo-moteurs, interrupteur, potentiomètre…
 
@@ -23,7 +23,7 @@ Une carte Fruit 8X2A peut gérer au choix, soit deux moteurs pas à pas 4 fils, 
 Le micro-processeur contient un programme qui peut être modifié (voir section ##Programmation). Selon le programme enregistré, la carte sera dédiée à une tâche ou à une autre : les borniers fourniront du courant pour des moteurs à courant continu ou pour des moteurs pas à pas ; les connecteurs seront affectés à des capteurs, à des LED. 
 
 ##La carte Fraisiever
-![carte fraisiever](carteFraisiever.png)
+![carte fraisiever](./carteFraisiever.png)
 
 La carte Fraisiever contient le module communication. La communication longue distance s'effectue par du câble téléphonique qui se branche sur les connecteurs RJ11 ; deux connecteurs noirs en haut à gauche de la photo.  
 La carte dispose de deux alimentations électriques. Le bornier situé près des connecteurs RJ11, en bas à gauche de la photo, alimente la partie communication longue distance. Le courant circule sur le câble RJ11 qu'on appelle le bus long et il faut ajouter de nouvelles alimentations si les cartes sont éloignées.  L'autre bornier, en haut à droite de la photo, alimente la partie communication avec les cartes Fruit locales. Il circule sur le câble en nappe qu'on appelle le bus court. 
@@ -38,7 +38,7 @@ carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever	
 
 La carte Pied et l'ordinateur peuvent se mettre à un endroit quelconque de ce circuit. La carte Pied est reliée ↨ à l'ordinateur par un câble USB (USB type A mâle - USB type B mâle). 
 
-![cable usb](cableR.png)
+![cable usb](./cableR.png)
 
 La carte Pied est reliée ↕ à la carte Fraisiever par du câble en nappe
 
@@ -99,6 +99,6 @@ Enfin, il est aussi possible de connecter les cartes Fruit Versa1 directement su
 ????? 
 On peut améliorer le réseau en connectant un bouchon sur le dernier connecteur du bus long (le câble téléphonique et les connecteurs RJ11) ; cela consomme le signal en fin de circuit. Le bouchon est une résistance 5 kΩ placée entre les deux fils de communication (attention à ne pas commettre d'erreur sur les fils concernés ; sur la photo, on voit les parties cuivrées du connecteur RJ11 ; si on plaçait ce bouchon dans un connecteur RJ11 de la photo de carte Fraisiever, le câble noir serait en haut ?????).
 
-![bouchon RJ11](bouchonRJ11R.png)
+![bouchon RJ11](./bouchonRJ11R.png)
 
 Si le rhizome est très long, il peut être intéressant de rafraîchir l'alimentation en 12 volts. Sur l'image, le fil noir serait branché à la masse ; le fil vert serait branché à la cathode d'une diode N4007 et l'anode de la diode sur +12V. La diode empêche le courant de passer dans l'autre sens.

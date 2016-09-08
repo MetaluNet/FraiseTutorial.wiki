@@ -1,13 +1,13 @@
-# Présentation  
+###  Présentation  
 Qu'est-ce que le système Fraise et à quoi peut-il servir ?
 
-# Environnement logiciel  
+### Environnement logiciel  
 La configuration à effectuer pour le logiciel Pure Data et l'installation du système Fraise
 
-# Cartes  
+### Cartes  
 Description des différentes cartes électroniques et connection des cartes entre elles
 
-# Identification et programmation d'une carte Fruit Versa1  
+### Identification et programmation d'une carte Fruit Versa1  
 Comment configurer une carte Versa1
 
 # Programmation, utilisation de la carte Versa1  

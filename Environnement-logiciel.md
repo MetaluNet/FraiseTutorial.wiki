@@ -6,7 +6,7 @@ Si ce n'est pas déjà fait, il faut créer un dossier `pd-externals` à la raci
 Récupérez le fichier `deken-plugin.tcl` sur le site [https://github.com/pure-data/deken](https://github.com/pure-data/deken)
  et placez-le dans le dossier `deken-plugin`. Cet outil vous permettra de rechercher et d'installer les bibliothèques externes utiles.
  
-Une fois cet outil installé, l'option `Find externals` apparaît dans le menu d'`Aide` du logiciel Pure-Data. Il suffit de taper le nom de la bibliothèque, puis de choisir parmi les différentes versions de la bibliothèque qui vous seront proposées. La bibliothèque sera installée dans le dossier `pd-externals`. 
+Une fois cet outil installé, l'option `Find externals` apparaît dans le menu d'`Aide` du logiciel Pure-Data. Il suffit de taper le nom de la bibliothèque, puis de choisir parmi les différentes versions de la bibliothèque qui vous seront proposées. La bibliothèque sera installée dans le dossier `pd-externals`. Cherchez et installez les bibliothèques `moonlib`, `hcs`, `ggee`, `comport` et `zexy`.
 
 Le logiciel Pd-extended trouvera les bibliothèques dans le dossier  `pd-externals` et les déclarera lui-même mais, pour le logiciel Pure Data, il faut indiquer qu'on utilise ces bibliothèques. 
 

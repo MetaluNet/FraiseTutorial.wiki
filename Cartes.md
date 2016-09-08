@@ -1,4 +1,4 @@
-##Les cartes Fruit 
+##Les cartes Fruits 
 
 ###La carte Fruit Versa1
 

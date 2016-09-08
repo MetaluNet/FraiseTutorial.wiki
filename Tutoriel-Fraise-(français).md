@@ -1,1 +1,1 @@
-[Fraise pas par pas](./fraisePasParPas)
+[Fraise pas par pas](./fraise\ Pas\ par\ Pas)

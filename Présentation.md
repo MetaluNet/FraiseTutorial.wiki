@@ -3,7 +3,7 @@ Le système Fraise est une plate-forme électronique développée pour la créat
 * un protocole de communication entre microprocesseurs implémenté dans un environnement logiciel ;
 * un ensemble de cartes électroniques conçues pour ce système. 
 
-Mais de façon plus générale, le système Fraise permettrait de développer des applications robotiques. Il permet de contrôler des composants actifs (moteurs, servomoteurs,…) et d'analyser les informations de récepteurs (interrupteurs, potentiomètres,…) par l'écriture de programmes, appelés patchs, Pure Data.
+Mais de façon plus générale, le système Fraise permettrait de développer des applications robotiques. Il permet de contrôler des composants actifs (moteurs, servomoteurs,…) et d'analyser les informations de récepteurs (interrupteurs, potentiomètres,…) par l'écriture de programmes, appelés patchs, écrits en Pure Data.
 
 Le système Fraise a été conçu par Antoine Rousseau qui fait partie du collectif Métalu. Plusieurs créations artistiques de Métalu s'appuient sur le système Fraise et peuvent donc illustrer quelques-unes de ses possibilités :
 

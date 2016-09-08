@@ -1,9 +1,26 @@
-Présentation  
-Environnement logiciel  
-Cartes  
-Identification et programmation d'une carte Fruit Versa1  
-Programmation, utilisation de la carte Versa1  
-Modification d'une carte Versa1  
-Assemblage des modules sur une carte Versa1  
-Un exemple général  
-Utilisation de la carte Fruit 8X2A  
+# Présentation  
+Qu'est-ce que le système Fraise et à quoi peut-il servir ?
+
+# Environnement logiciel  
+La configuration à effectuer pour le logiciel Pure Data et l'installation du système Fraise
+
+# Cartes  
+Description des différentes cartes électroniques et connection des cartes entre elles
+
+# Identification et programmation d'une carte Fruit Versa1  
+Comment configurer une carte Versa1
+
+# Programmation, utilisation de la carte Versa1  
+Comment utiliser une carte configurée
+
+# Modification d'une carte Versa1  
+Comment modifier la configuration d'une carte Versa1
+
+# Assemblage des modules sur une carte Versa1 
+Les différents modules permettant de configurer une carte Versa1
+ 
+# Un exemple général  
+Un exemple utilisant les différents modules (à faire)
+
+# Utilisation de la carte Fruit 8X2A  
+Comment configurer une carte 8X2A et utiliser le module DCMotor 

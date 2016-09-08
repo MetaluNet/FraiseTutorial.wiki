@@ -16,7 +16,7 @@ Comment utiliser une carte Versa1 configurée
 ### [Modification d'une carte Versa1](./Modification\ Versa1)  
 Comment modifier la configuration d'une carte Versa1
 
-### Assemblage des modules sur une carte Versa1 
+### [Assemblage des modules sur une carte Versa1](./Modules\ Versa1) 
 Les différents modules permettant de configurer une carte Versa1
  
 ### Un exemple général  

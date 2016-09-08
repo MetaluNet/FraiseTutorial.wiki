@@ -10,7 +10,7 @@ Description des différentes cartes électroniques et connection des cartes entr
 ### [Identification et programmation d'une carte Fruit Versa1](./Identification-Versa1)
 Comment configurer une carte Versa1
 
-### Programmation, utilisation de la carte Versa1  
+### [Programmation, utilisation de la carte Versa1](./UtilisationVersa1)  
 Comment utiliser une carte configurée
 
 ### Modification d'une carte Versa1  

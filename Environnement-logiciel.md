@@ -37,7 +37,7 @@ Enfin, pour les ordinateurs dotés d'un processeur 64 bits, il faut installer le
 ##Environnement Fraise
 Il vous faut ensuite installer le dossier Fraise. Vous pourriez mémoriser le dossier Fraise à un endroit quelconque de votre espace mémoire mais nous conseillons de l'installer dans le dossier `pd-externals`. Pour installer le dossier Fraise, plusieurs solutions :
 
-* première possibilité : vous allez sur le site [https://github.com/MetaluNet/Fraise](https://github.com/MetaluNet/Fraise) ; vous téléchargez le fichier et vous le décompressez ; 
+* première possibilité : vous téléchargez le fichier [https://github.com/MetaluNet/Fraise/archive/master.zip](https://github.com/MetaluNet/Fraise/archive/master.zip) et vous le décompressez ; 
 * deuxième possibilité : vous ouvrez un terminal, vous vous placez dans le dossier `pd-externals` et vous tapez la commande    
             `git clone https://github.com/MetaluNet/Fraise.git`
 

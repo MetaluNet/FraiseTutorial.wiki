@@ -7,13 +7,13 @@ La configuration à effectuer pour le logiciel Pure Data et l'installation du sy
 ### [Cartes](./cartes)  
 Description des différentes cartes électroniques et connection des cartes entre elles
 
-### [Identification et programmation d'une carte Fruit Versa1](./Identification-Versa1)
+### [Identification et programmation d'une carte Fruit Versa1](./Identification\ Versa1)
 Comment configurer une carte Versa1
 
-### [Programmation, utilisation de la carte Versa1](./UtilisationVersa1)  
+### [Programmation, utilisation de la carte Versa1](./Utilisation\ Versa1)  
 Comment utiliser une carte configurée
 
-### Modification d'une carte Versa1  
+### [Modification d'une carte Versa1](./Modification\ Versa1)  
 Comment modifier la configuration d'une carte Versa1
 
 ### Assemblage des modules sur une carte Versa1 

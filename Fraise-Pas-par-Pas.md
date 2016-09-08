@@ -22,5 +22,5 @@ Les différents modules permettant de configurer une carte Versa1
 ### Un exemple général  
 Un exemple utilisant les différents modules (à faire)
 
-### Utilisation de la carte Fruit 8X2A  
+### [Utilisation de la carte Fruit 8X2A](./Utilisation\ 8X2A)  
 Comment configurer une carte 8X2A et utiliser le module DCMotor 

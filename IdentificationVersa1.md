@@ -24,7 +24,7 @@ Le premier paramètre de cet objet est le numéro du port USB que la carte Pied 
 ![utils pied](./utilsPied.png)  
 Puis sur `list_serial_devices` qui va afficher les ports USB affectés. L'affichage apparaît dans `Fenêtre-Fenêtre PD`. La carte Pied apparaîtra probablement avec le nom `/dev/ttyACM0`. Le numéro du port figure sur la même ligne, ici le port est 0.  
 ![comport](./fenetrePDcomportR.png)  
-Si vous avez un doute vous pouvez essayer d'afficher les numéros de ports quand le câble est connecté et quand il est déconnecté. S'il n'y a pas de différence, il y a un problème.
+Si vous avez un doute vous pouvez essayer d'afficher les numéros de ports quand le câble USB est connecté et quand il est déconnecté. S'il n'y a pas de différence, il y a un problème.
 
 Le deuxième paramètre est l'adresse d'un port service qui ne pourrait pas être utilisé par le système Linux, ici 54321 convient. Éditez l'objet `pied/pied` pour y ajouter le numéro du port USB et cette adresse.  
 ![pied et parametres](./piedPiedParametres.png)

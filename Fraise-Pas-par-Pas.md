@@ -11,7 +11,7 @@ Description des différentes cartes électroniques et connection des cartes entr
 Comment configurer une carte Versa1
 
 ### [Programmation, utilisation de la carte Versa1](./Utilisation\ Versa1)  
-Comment utiliser une carte configurée
+Comment utiliser une carte Versa1 configurée
 
 ### [Modification d'une carte Versa1](./Modification\ Versa1)  
 Comment modifier la configuration d'une carte Versa1

@@ -32,7 +32,7 @@ La carte dispose de deux alimentations électriques. Le bornier situé près des
 
 Le système Fraise a été conçu pour pouvoir commander des composants distants. Le système a aussi été conçu pour séparer la partie communication et la partie alimentation de puissance des moteurs. Cela offre une protection contre des branchements défectueux qui auraient risqué d'endommager toutes les cartes électroniques.
  
-La communication longue distance se fait par les cartes Fraisiever sont reliées ↔ entre elles par un câble téléphonique (RJ11 6P4C mâle - RJ11 6P4C mâle). Sur la carte Fraisiever, il y a deux connecteurs RJ11 (connecteurs noirs en haut à gauche de la photo). Deux câbles téléphoniques pourront donc partir de cette carte. Cela permet de connecter une carte à la précédente et à la suivante ; on peut ainsi construire un long circuit. Les dernières cartes Fraisiever, aux extrémités du circuit, n'ont qu'un seul connecteur RJ11 utilisé. On réalise ainsi le bus long. 
+La communication longue distance se fait par les cartes Fraisiever qui sont reliées ↔ entre elles par un câble téléphonique (RJ11 6P4C mâle - RJ11 6P4C mâle). Sur la carte Fraisiever, il y a deux connecteurs RJ11 (connecteurs noirs en haut à gauche de la photo). Deux câbles téléphoniques pourront donc partir de cette carte. Cela permet de connecter une carte à la précédente et à la suivante ; on peut ainsi construire un long circuit. Les dernières cartes Fraisiever, aux extrémités du circuit, n'ont qu'un seul connecteur RJ11 utilisé. On réalise ainsi le bus long. 
 
 carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever	↔	carte Fraisiever
 

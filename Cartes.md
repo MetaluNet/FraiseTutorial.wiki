@@ -27,10 +27,11 @@ Le micro-processeur contient un programme qui peut être modifié (voir section 
 
 La carte Fraisiever contient le module communication. La communication longue distance s'effectue par du câble téléphonique qui se branche sur les connecteurs RJ11 ; deux connecteurs noirs en haut à gauche de la photo.  
 La carte dispose de deux alimentations électriques. Le bornier situé près des connecteurs RJ11, en bas à gauche de la photo, alimente la partie communication longue distance. Le courant circule sur le câble RJ11 qu'on appelle le bus long et il faut ajouter de nouvelles alimentations si les cartes sont éloignées.  L'autre bornier, en haut à droite de la photo, alimente la partie communication avec les cartes Fruit locales. Il circule sur le câble en nappe qu'on appelle le bus court. 
+La carte Fraisiever contient deux optocoupleurs TLP2531 qui garantissent une isolation électrique. Un optocoupleur contient des LED et des phototransistors ; il transmet l'information sous forme de lumière infrarouge plutôt que sous forme de courant électrique.
 
 ##L'architecture du réseau
 
-Le système Fraise a été conçu pour pouvoir commander des composants distants. Le système a aussi été conçu pour séparer la partie communication et la partie alimentation de puissance des moteurs. Cela offre une protection contre des branchements défectueux qui auraient risqué d'endommager toutes les cartes électroniques.
+Le système Fraise a été conçu pour pouvoir commander des composants distants. Le système a aussi été conçu pour séparer la partie communication et la partie alimentation de puissance des moteurs ou même des lumières. Cela offre une protection contre des branchements défectueux qui auraient risqué d'endommager toutes les cartes électroniques.
  
 La communication longue distance se fait par les cartes Fraisiever qui sont reliées ↔ entre elles par un câble téléphonique (RJ11 6P4C mâle - RJ11 6P4C mâle). Sur la carte Fraisiever, il y a deux connecteurs RJ11 (connecteurs noirs en haut à gauche de la photo). Deux câbles téléphoniques pourront donc partir de cette carte. Cela permet de connecter une carte à la précédente et à la suivante ; on peut ainsi construire un long circuit. Les dernières cartes Fraisiever, aux extrémités du circuit, n'ont qu'un seul connecteur RJ11 utilisé. On réalise ainsi le bus long. 
 
@@ -93,7 +94,8 @@ Des cartes Fruits Versa1 peuvent aussi être ajoutées sur le bus court de la ca
 |    |  	   |     |	    |     | 	   |         | 	  |     | 	  |      |  
 
 
-Enfin, il est aussi possible de connecter les cartes Fruit Versa1 directement sur la carte Pied. Dans ce cas particulier, c'est principalement l'alimentation électrique qui limitera le nombre de cartes Fruits Versa1. Si l'application n'utilise que des potentiomètres (qui ne consomment que très peu), on peut mettre plusieurs cartes Fruits Versa1. S'il s'agit de LED, il faudra vérifier leur consommation mais on peut certainement en mettre un grand nombre. Par contre, même s'il est théoriquement possible de brancher jusqu'à douze servomoteurs (qui consomment plus) sur une seule carte Fruit Versa1, il est préférable, dans ce cas, d'utiliser une carte Fraisiever pour bénéficier de l'alimentation auxiliaire.
+Enfin, il est aussi possible de connecter les cartes Fruit Versa1 directement sur la carte Pied. Dans ce cas particulier, c'est principalement l'alimentation électrique qui limitera le nombre de cartes Fruits Versa1. Si l'application n'utilise que des potentiomètres (qui ne consomment que très peu), on peut mettre plusieurs cartes Fruits Versa1. S'il s'agit de LED, il faudra vérifier leur consommation mais on peut certainement en mettre un grand nombre. Par contre, même s'il est théoriquement possible de brancher jusqu'à douze servomoteurs (qui consomment plus) sur une seule carte Fruit Versa1, il est préférable, dans ce cas, d'utiliser une carte Fraisiever pour bénéficier de l'alimentation auxiliaire.  
+Cependant, rappelons que c'est la carte Fraisiever qui contient les optocoupleurs et qu'en ne l'utilisant pas, on se retire une protection contre des branchements défectueux. 
 
 
 ????? 
